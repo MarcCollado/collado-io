@@ -9,14 +9,14 @@ Gatsby 5 + React 18. Posts are Markdown files; RSS feeds in and out.
 ## Run
 
 ```bash
-npm install
+npm ci
 npm run develop   # dev server at localhost:8000
 npm run preview   # production build, served at localhost:9000
 npm test          # includes the tag rules below
 npm run format    # Prettier; CI fails on unformatted files
 ```
 
-Node version: `.nvmrc`.
+Node: `.nvmrc`.
 
 ## Deploy
 
