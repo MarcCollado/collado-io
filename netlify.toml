@@ -1,5 +1,9 @@
+# Build settings live here, not in the Netlify UI (Node: .nvmrc).
+[build]
+command = "npm run build"
+publish = "public"
+
 [context.production]
-command = "gatsby build"
 environment = { NODE_ENV = "production" }
 
 [functions]
