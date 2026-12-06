@@ -90,6 +90,7 @@
     },
     "fflate": "^0.7.5",
     "sharp": "$sharp",
-    "qs": "^6.16.1"
+    "qs": "^6.16.1",
+    "webpack-dev-middleware": "^7.4.6"
   }
 }
